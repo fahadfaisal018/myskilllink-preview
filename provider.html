@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; form-action 'self'; base-uri 'none'; object-src 'none'; connect-src 'none'">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Provider profile · MySkillLink</title>
+<meta name="theme-color" content="#2563eb">
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="font.css">
+<link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="provider.css">
+<script src="icons.js" defer></script>
+<script src="directory.js" defer></script>
+<script defer src="chat.js"></script>
+
+<script src="provider.js" defer></script>
+</head>
+<body><div class="demoNotice"><strong>Design preview</strong> · Use sample data only. <a href="app.html">Browse all screens</a></div>
+<a href="#profile" class="skip">Skip to provider</a>
+<header class="shell mast">
+ <a class="logo" href="index.html" aria-label="MySkillLink home"><img src="assets/mark.svg" alt="">MySkill<span>Link</span></a>
+ <nav aria-label="Main"><a href="index.html#directory">Find a provider</a><a href="index.html#guide">How it works</a><a href="app.html?view=welcome">Become a provider</a></nav>
+ <div class="actions"><a class="launch" href="app.html" aria-label="All screens"><i data-i="Images"></i><span>All screens</span></a>
+  <a id="user" href="app.html?view=login">Log in</a>
+  <a class="blue post" href="app.html?view=post"><i data-i="Plus"></i>Post a request</a>
+  <a class="hamburger" href="app.html?view=menu" aria-label="Menu"><i data-i="Menu"></i></a>
+ </div>
+</header>
+<main class="shell" id="profile">
+ <div class="row top">
+  <nav aria-label="Breadcrumb"><a href="index.html#directory"><i data-i="ArrowLeft"></i> Providers</a><i data-i="ChevronRight"></i><a id="category"></a><i data-i="ChevronRight"></i><span id="crumb"></span></nav>
+  <div class="tools-profile"><button id="copy"><i data-i="Share"></i><span>Share</span></button>
+   <button id="favorite" aria-pressed="false"><i data-i="Heart"></i><span>Save</span></button></div>
+ </div>
+ <div id="copy-error" hidden><label>Copy profile link <input readonly></label></div>
+ <section class="portfolio" aria-label="Work photos">
+  <div id="gallery"></div>
+  <button id="expand" aria-expanded="false"><i data-i="Images"></i><span>View photos</span></button>
+  <div class="photo-nav"><button aria-label="Previous photo" id="prior"><i data-i="ChevronLeft"></i></button><span id="counter"></span><button aria-label="Next photo" id="next"><i data-i="ChevronRight"></i></button></div>
+ </section>
+ <div class="layout">
+  <section class="intro">
+   <div class="identity"><div id="face"></div>
+   <div><h1 id="person"></h1><div class="details"><span id="town"></span><a id="score" href="#reviews"></a></div></div></div>
+   <p id="bio"></p>
+   <a class="blue quick-message" href="#contact"><i data-i="MessageCircle"></i>Request service</a>
+  </section>
+  <aside id="contact" aria-labelledby="contact-title">
+   <h2 id="contact-title">Request service</h2>
+   <p id="help"></p>
+   <div id="thread"></div>
+   <form id="composer" novalidate>
+    <label for="message">Your message</label>
+    <textarea id="message" name="content" rows="4" required maxlength="2000" placeholder="What needs fixing? Include the location and any details that might help."></textarea>
+    <button class="blue"><i data-i="MessageCircle"></i><span>Message provider</span></button>
+    <small id="status" role="status">Demo messages stay on this device.</small>
+   </form>
+   <div class="protect"><i data-i="ShieldCheck"></i><div><strong>Payment protection</strong><p>Review the custom order before you pay. Funds are held until completion or the end of the review period.</p></div></div>
+  </aside>
+  <div class="sections">
+   <section id="services" aria-label="Service listings"></section>
+   <section id="reviews">
+    <div class="row"><h2>Reviews</h2><button class="write" aria-expanded="false">Leave a review</button></div>
+    <div id="review-form" hidden></div>
+    <div id="comments"></div>
+   </section>
+  </div>
+ </div>
+</main>
+<footer><div class="shell">
+ <div class="row foot"><a class="logo" href="index.html"><img src="assets/mark.svg" alt="">MySkill<span>Link</span></a>
+ <a href="app.html?view=saved">Saved providers</a><a href="app.html?view=requests">My requests</a><a href="app.html?view=messages">Messages</a><a href="index.html#guide">How it works</a><a href="app.html">All screens</a></div>
+ <div class="row sub"><small>© 2026 MySkillLink LLC</small><small>Static preview with sample providers and reviews</small></div>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; form-action 'self'; base-uri 'none'; object-src 'none'; connect-src 'none'">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Service listing · MySkillLink</title>
+<meta name="theme-color" content="#2563eb">
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="font.css">
+<link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="service.css">
+<script src="icons.js" defer></script>
+<script src="directory.js" defer></script>
+<script src="service.js" defer></script>
+</head>
+<body><div class="demoNotice"><strong>Design preview</strong> · Use sample data only. <a href="app.html">Browse all screens</a></div>
+<a href="#main" class="skip">Skip to content</a>
+<header class="shell mast">
+ <a class="logo" href="index.html" aria-label="MySkillLink home"><img src="assets/mark.svg" alt="">MySkill<span>Link</span></a>
+ <nav aria-label="Main"><a href="index.html#directory">Find a provider</a><a href="index.html#guide">How it works</a><a href="app.html?view=welcome">Become a provider</a></nav>
+ <div class="actions"><a class="launch" href="app.html" aria-label="All screens"><i data-i="Images"></i><span>All screens</span></a>
+  <a id="user" href="app.html?view=login">Log in</a>
+  <a class="blue post" href="app.html?view=post"><i data-i="Plus"></i>Post a request</a>
+  <a class="hamburger" href="app.html?view=menu" aria-label="Menu"><i data-i="Menu"></i></a>
+ </div>
+</header>
+<main id="main" class="shell">
+ <div class="trail row">
+  <nav aria-label="Breadcrumb">
+   <a class="return" href="index.html?action=all"><i data-i="ArrowLeft"></i>All services</a>
+   <i data-i="ChevronRight"></i><a id="category"></a>
+   <i data-i="ChevronRight"></i><span id="current"></span>
+  </nav>
+  <button id="share"><i data-i="Share"></i><span>Share</span></button>
+ </div>
+ <label id="copy" hidden>Copy listing link <input readonly></label>
+ <div class="service">
+  <section class="heading">
+   <h1></h1>
+   <div class="address"><i data-i="MapPin"></i><span id="location"></span><span id="distance"></span></div>
+  </section>
+  <section id="media" aria-label="Service gallery">
+   <div class="stage">
+    <div id="shot" role="img"></div>
+    <button class="round" id="prev" aria-label="Previous photo"><i data-i="ChevronLeft"></i></button>
+    <button class="round" id="next" aria-label="Next photo"><i data-i="ChevronRight"></i></button>
+    <span id="count" aria-live="polite"></span>
+   </div>
+   <div id="thumbs" role="group" aria-label="Choose a photo"></div>
+  </section>
+  <aside class="owner" aria-label="Listing provider">
+   <a id="identity"><span class="portrait"></span><div><small>Listing by</small><h2 id="author"></h2><span class="presence">Online now</span></div></a>
+   <a id="rating"></a>
+   <dl></dl>
+   <div class="cta">
+    <a class="blue" id="request"><i data-i="MessageCircle"></i>Request service</a>
+    <a id="profile">View profile &amp; reviews</a>
+   </div>
+   <p class="explain">Message the provider to agree on the work and price. You only pay after reviewing a custom order.</p>
+  </aside>
+  <section id="details"><h2>Service details</h2><p id="description"></p><button aria-controls="description" aria-expanded="false" id="toggle" hidden>Show more</button></section>
+ </div>
+</main>
+<footer><div class="shell">
+ <div class="row foot"><a class="logo" href="index.html"><img src="assets/mark.svg" alt="">MySkill<span>Link</span></a>
+ <a href="app.html?view=saved">Saved providers</a><a href="app.html?view=requests">My requests</a><a href="app.html?view=messages">Messages</a><a href="index.html#guide">How it works</a><a href="app.html">All screens</a></div>
+ <div class="row sub"><small>© 2026 MySkillLink LLC</small><small>Static preview with sample listings, distance, online status and reviews</small></div>
+</div></footer>
+</body>
+</html>

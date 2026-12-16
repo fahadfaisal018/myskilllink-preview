@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; form-action 'self'; base-uri 'none'; object-src 'none'; connect-src 'none'">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Messages · MySkillLink</title>
+<meta name="theme-color" content="#2563eb">
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="font.css">
+<link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="service.css">
+<script src="icons.js" defer></script>
+<script src="directory.js" defer></script>
+<script defer src="chat.js"></script>
+
+<script src="service.js" defer></script>
+</head>
+<body><div class="demoNotice"><strong>Design preview</strong> · Use sample data only. <a href="app.html">Browse all screens</a></div>
+<a href="#main" class="skip">Skip to content</a>
+<header class="shell mast">
+ <a class="logo" href="index.html" aria-label="MySkillLink home"><img src="assets/mark.svg" alt="">MySkill<span>Link</span></a>
+ <nav aria-label="Main"><a href="index.html#directory">Find a provider</a><a href="index.html#guide">How it works</a><a href="app.html?view=welcome">Become a provider</a></nav>
+ <div class="actions"><a class="launch" href="app.html" aria-label="All screens"><i data-i="Images"></i><span>All screens</span></a>
+  <a id="user" href="app.html?view=login">Log in</a>
+  <a class="blue post" href="app.html?view=post"><i data-i="Plus"></i>Post a request</a>
+  <a class="hamburger" href="app.html?view=menu" aria-label="Menu"><i data-i="Menu"></i></a>
+ </div>
+</header>
+<main id="main" class="shell">
+ <section class="chat">
+  <a class="return" id="back" href="app.html?view=messages"><i data-i="ArrowLeft"></i><span>Messages</span></a>
+  <a id="identity"><span class="portrait"></span><div><h1 id="author"></h1><span class="presence">Online now</span></div></a>
+  <a id="context" hidden></a>
+  <div id="thread" role="log" aria-label="Conversation"></div>
+  <form id="send" novalidate><label for="message">Your message</label>
+   <textarea id="message" required maxlength="2000" rows="4" placeholder="Describe the job, where you need help, and any parts you have."></textarea>
+   <button class="blue"><i data-i="Send"></i>Send demo message</button>
+   <small role="status">Messages stay in this browser. No provider will be contacted.</small>
+  </form>
+ </section>
+</main>
+<footer><div class="shell">
+ <div class="row foot"><a class="logo" href="index.html"><img src="assets/mark.svg" alt="">MySkill<span>Link</span></a>
+ <a href="app.html?view=saved">Saved providers</a><a href="app.html?view=requests">My requests</a><a href="app.html?view=messages">Messages</a><a href="index.html#guide">How it works</a><a href="app.html">All screens</a></div>
+ <div class="row sub"><small>© 2026 MySkillLink LLC</small><small>Static preview with sample listings, distance, online status and reviews</small></div>
+</div></footer>
+</body>
+</html>

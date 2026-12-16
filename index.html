@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; form-action 'self'; base-uri 'none'; object-src 'none'; connect-src 'none'">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MySkillLink — Find mobile repair professionals</title>
+<meta name="description" content="Find mobile technicians in your area, discuss a repair directly or post a request to compare offers.">
+<meta name="theme-color" content="#2563eb">
+<link rel="icon" href="assets/mark.svg">
+<link rel="preload" href="assets/visit.png" as="image">
+<link rel="stylesheet" href="font.css">
+<link rel="stylesheet" href="home.css">
+<script src="icons.js" defer></script>
+<script src="directory.js" defer></script>
+<script defer src="archive.js"></script>
+<script src="home.js" defer></script>
+</head>
+<body><div class="demoNotice"><strong>Design preview</strong> · Use sample data only. <a href="app.html">Browse all screens</a></div>
+<a href="#directory" class="skip">Skip to providers</a>
+<header class="shell mast">
+ <a class="logo" href="./index.html" aria-label="MySkillLink home"><img src="assets/mark.svg" alt="">MySkill<span>Link</span></a>
+ <nav aria-label="Main"><a href="#directory">Find a provider</a><a href="#guide">How it works</a><button data-action="provider">Become a provider</button></nav>
+ <div class="actions"><a class="launch" href="app.html" aria-label="All screens"><i data-i="Images"></i><span>All screens</span></a>
+  <button class="round" data-action="saved" aria-label="Saved providers" hidden><i data-i="Heart"></i></button>
+  <a class="signUp" href="app.html?view=signup">Sign up</a><button id="user"  data-action="login">Log in</button>
+  <button class="blue post" data-action="post"><i data-i="Plus"></i>Post a request</button>
+  <button class="hamburger" data-action="menu" aria-label="Open menu"><i data-i="Menu"></i></button>
+ </div>
+</header>
+<main class="shell" id="home">
+ <section class="lead">
+  <div class="hero-photo"></div>
+  <h1>Repair pros<br class="narrow"> who<br class="wide"> come<br class="narrow"> to you.</h1>
+  <p>Find a local technician or <button class="inline" data-action="post">post a request</button> to compare offers.</p>
+  <form id="finder" role="search" autocomplete="off">
+   <label class="query"><i data-i="Search"></i><input type="search" aria-label="Search services or providers" placeholder="What needs fixing?" maxlength="80" aria-controls="suggestions"></label>
+   <button type="button" class="place" data-action="place" ><i data-i="MapPin"></i><span id="city">Austin, TX</span><i data-i="ChevronDown"></i></button>
+   <button type="submit" class="blue go">Search</button>
+   <div id="suggestions" hidden></div>
+  </form>
+ </section>
+ <div class="rail">
+  <button class="round left" data-action="backCat" aria-label="Previous categories" hidden><i data-i="ChevronLeft"></i></button>
+  <nav id="categories" aria-label="Service categories"></nav>
+  <button class="round right" data-action="nextCat" aria-label="More categories" hidden><i data-i="ChevronRight"></i></button>
+ </div>
+ <section id="directory" aria-labelledby="heading">
+  <div class="row title"><h2 id="heading" aria-live="polite"></h2>
+   <div class="controls">
+    <button class="plain" id="showAll" data-action="more">View all</button>
+    <button class="round" data-action="prev" aria-label="Previous providers"><i data-i="ChevronLeft"></i></button>
+    <button class="round" data-action="next" aria-label="Next providers"><i data-i="ChevronRight"></i></button>
+   </div>
+  </div>
+  <div class="row tools" hidden>
+   <button data-action="clear"><i data-i="X"></i>Clear filters</button>
+   <label><i data-i="SlidersHorizontal"></i><select id="sort" aria-label="Sort providers"><option value="default">Recommended</option><option value="rating">Highest rated</option><option value="experience">Most experience</option></select></label>
+  </div>
+  <details id="moreTerms" hidden></details><div id="geo"></div><div id="people"></div>
+ </section>
+ <section id="guide">
+  <div class="directions">
+   <h2>How it works</h2>
+   <div class="switch" role="group" aria-label="Compare ways to hire">
+    <button data-action="route" data-key="direct" aria-pressed="true">Find a provider</button>
+    <button data-action="route" data-key="request" aria-pressed="false">Post a request</button>
+   </div>
+   <ol id="steps"></ol>
+   <button id="start" class="blue"></button>
+  </div>
+  <div class="illustration" aria-hidden="true">
+   <div id="example"></div>
+  </div>
+ </section>
+ <section class="answers"><h2>Common questions</h2>
+  <div>
+   <details><summary>What should I include in a request?</summary><p>Describe the problem, where you need help, your budget, and whether you already have parts. For a vehicle or appliance, include the make and model. You can flag urgent requests.</p></details>
+   <details><summary>How do I know what the job will cost?</summary><p>Providers can work hourly or quote a flat rate. Discuss labor, parts, and travel with the technician and review the price in the offer or custom order before paying.</p></details>
+   <details><summary>When does the technician get paid?</summary><p>You pay for the agreed order up front. The provider submits proof of service when the work is done. Review it and confirm completion to release the payout. If you don’t respond, payment can be released automatically after the review period.</p></details>
+   <details><summary>What if something goes wrong?</summary><p>Open a dispute from the order before the review period ends. Either side can submit evidence. The payout stays on hold while the dispute is reviewed.</p></details>
+  </div>
+ </section>
+ <section class="join row"><div><h2>Take your skills on the road.</h2><p>List your services, find local requests and send offers.</p></div><button data-action="provider">Become a provider <i data-i="ArrowRight"></i></button></section>
+</main>
+<main class="shell" id="actionPage" hidden>
+<button class="back-home" data-action="close"><i data-i="ArrowLeft"></i>Back to home</button>
+<h2 id="page-title" tabindex="-1"></h2><div id="panel"></div></main>
+<footer><div class="shell">
+ <div class="row foot"><a class="logo" href="./index.html"><img src="assets/mark.svg" alt="">MySkill<span>Link</span></a>
+ <button data-action="saved">Saved providers</button><button data-action="activity">My requests</button><button data-action="messages">Messages</button><a href="#guide">How it works</a><a href="app.html">All screens</a></div>
+ <div class="row sub"><small>© 2026 MySkillLink LLC</small><small>Homepage preview with sample profiles and reviews</small></div>
+</div></footer>
+
+<div role="status" id="updates"></div>
+</body>
+</html>
